@@ -54,7 +54,7 @@
 
 ```powershell
 # Navigate to project root
-cd "d:\Downloads\SkinSense — Intelligent Dermatological Assessment System"
+cd "D:\Downloads\SkinSense — Intelligent Dermatological Assessment System"
 
 # Create virtual environment
 python -m venv venv
@@ -64,20 +64,17 @@ python -m venv venv
 ```
 
 *(Linux/macOS equivalent)*
+
 ```bash
 python3 -m venv venv
 source venv/bin/activate
 ```
-
----
 
 ### 2. Install Dependencies
 
 ```powershell
 pip install -r requirements.txt
 ```
-
----
 
 ### 3. Supplied Models and Research Screening
 
@@ -89,15 +86,11 @@ python training/train_triage.py
 python training/evaluate_screening.py
 ```
 
----
-
 ### 4. Run Automated Test Suite
 
 ```powershell
 python -m pytest tests/test_screening.py tests/test_fuzzy.py tests/test_medical_guidance_engine.py
 ```
-
----
 
 ### 5. Start the Flask Backend Server
 
@@ -114,6 +107,7 @@ python app.py
 ```
 
 Access the application in your browser at:
+
 `http://127.0.0.1:5000`
 
 ---
